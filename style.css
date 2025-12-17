@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dbeafe, #f4f6f8);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* main card */
+.container {
+  background: #ffffff;
+  width: 360px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #0d6efd;
+}
+
+/* input + button */
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  outline: none;
+}
+
+.input-box input:focus {
+  border-color: #0d6efd;
+}
+
+.input-box button {
+  padding: 10px 16px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-box button:hover {
+  background: #0b5ed7;
+}
+
+/* list */
+ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+/* task item */
+li {
+  background: #f1f5f9;
+  padding: 10px 35px 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #e2e8f0;
+}
+
+/* completed task */
+li.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* delete button */
+.delete {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete:hover {
+  color: red;
+}
